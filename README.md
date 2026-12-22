@@ -743,7 +743,7 @@ The client is type-checked and built with `npm run typecheck --workspace=@snip/c
   `from` is inclusive and `to` is exclusive, and `generate_series` fills empty days in SQL so every
   response has a fixed number of buckets. UTC avoids daylight-saving gaps and makes daily visitor
   salt rotation deterministic.
-- **Per-user link-creation rate limit**: `POST /api/links` is keyed by the authenticated user id,
+- **Per-user link-creation rate limit**: `POST /api/links` is keyedd by the authenticated user id,
   not by IP, so users behind a shared NAT do not consume each other's quota. The default is 20 per
   hour and is configurable via `LINK_RATE_LIMIT_MAX` and `LINK_RATE_LIMIT_WINDOW_MS`. Login and
   registration remain IP-keyed because there is no authenticated user yet.
