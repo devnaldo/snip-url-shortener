@@ -837,4 +837,4 @@ The client is type-checked and built with `npm run typecheck --workspace=@snip/c
 
 OpenCode and Claude were used for scaffolding, implementation, and review. I reviewed and understand
 all code in this repository, including the architecture, the redirect and click-tracking path, the
-analytics SQL, the authentication and ownership rules, and the test.
+analytics SQL, the authentication and ownership rules, and the tests.
